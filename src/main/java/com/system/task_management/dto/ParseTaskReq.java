@@ -1,0 +1,22 @@
+package com.system.task_management.dto;
+
+import jakarta.validation.constraints.NotBlank;
+
+
+public class ParseTaskReq {
+
+    @NotBlank
+    private String text;
+
+
+    public ParseTaskReq() {
+    }
+
+    public String getText() {
+        return text;
+    }
+
+    public void setText(String text) {
+        this.text = text;
+    }
+}
